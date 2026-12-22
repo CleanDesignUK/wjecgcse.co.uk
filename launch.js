@@ -48,7 +48,7 @@ if(plan){
    const topic=next.querySelector('a.lesson')
    line.textContent='Try next · Unit '+topic.pathname[5]+' · '
    line.append(topic.cloneNode(true))
-  }else line.textContent=available.length?'Ready for a timed mock? Choose Mock papers in the menu.':'Clear a filter to find more topics.'
+  }else line.textContent=available.length?'Ready for a timed mock? Choose Predicted papers in the menu.':'Clear a filter to find more topics.'
   plan.querySelector('button').onclick=()=>{fields.forEach(el=>el.value='');refresh();fields[0].focus()}
  }
  function refresh(){update();summarize()}
